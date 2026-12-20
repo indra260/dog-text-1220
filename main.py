@@ -1,16 +1,16 @@
 """Write the dog's one-line text to /output/entry.txt.
 
-The line is a fixed string, so every run is byte-identical: a deadpan
-status update from a dog whose cat has taken the bed: the dog is on
-the floor like a tenant who missed rent, and the only acceptable
-forms of rescue are help or ham, in that order of urgency.
+The line is a fixed string, so every run is byte-identical: a dog
+that has spotted the suitcase, packed itself, and worked out exactly
+what has to come out of the bag for the plan to work. At 90
+characters it sits well inside the 1-160 character gate.
 """
 
 import os
 
 LINE = (
-    "Update: the cat is asleep on my bed. I'm on the floor like a "
-    "tenant who missed rent. Send help or ham."
+    "I saw the suitcase. I've packed myself. I fit if you remove "
+    "the shoes and your conscience."
 )
 
 
